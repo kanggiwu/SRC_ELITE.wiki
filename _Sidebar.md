@@ -97,10 +97,7 @@
 <summary>주간회고록</summary>
 <div markdown="1">       
 
-* <a href="https://github.com/geundu/KOSMO80_FINAL/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D-1%EC%A3%BC%EC%B0%A8-5-25-~-5-30"> 1주차 5/25 ~ 5/30</a> <br>
-* <a href="https://github.com/geundu/KOSMO80_FINAL/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D-2%EC%A3%BC%EC%B0%A8-5-31-~-6-6"> 2주차 5/31 ~ 6/6 </a> <br>
-* <a href="https://github.com/geundu/KOSMO80_FINAL/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D-3%EC%A3%BC%EC%B0%A8-6-7-~-6-13"> 3주차 6/7 ~ 6/13 </a> <br>
-* <a href="https://github.com/geundu/KOSMO80_FINAL/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D-4%EC%A3%BC%EC%B0%A8-6-14-~-6-20"> 4주차 6/14 ~ 6/20 </a> <br>
+* <a href="https://github.com/kanggiwu/ERP_Program/wiki/2021-06-14~2021-06-20"> 4주차 6/14 ~ 6/20 </a> <br>
 
 
 
