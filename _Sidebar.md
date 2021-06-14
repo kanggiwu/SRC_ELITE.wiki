@@ -3,8 +3,8 @@
 
 <strong> 📃 Document </storng>
 * [00. 참고설계문서](https://github.com/geundu/KOSMO80_FINAL/wiki/%EC%B0%B8%EA%B3%A0%EC%84%A4%EA%B3%84%EB%AC%B8%EC%84%9C)
-* [01. 요구사항 정의서](https://github.com/geundu/KOSMO80_FINAL/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EC%A0%95%EC%9D%98%EC%84%9C)
-* [02. 요구사항 명세서](https://github.com/geundu/KOSMO80_FINAL/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
+* [01. 요구사항 정의서](https://docs.google.com/presentation/d/1RqamXRqZFgKU85WPzVtvGjvTUsTMk-9t/edit#slide=id.p46)
+* [02. 요구사항 명세서](https://docs.google.com/presentation/d/1RqamXRqZFgKU85WPzVtvGjvTUsTMk-9t/edit#slide=id.p46)
 * [03. UI 목업, UI 명세서](https://www.figma.com/file/tfi7ld77aKXMS8ebBxJIfo/KOSMO80-%ED%8C%8C%ED%94%84%EB%A6%AC%EC%B9%B4-FRONT-END-TEAM-FIGMA?node-id=0%3A1)
 * [05. FlowChart](https://whimsical.com/XwTNV2bRCKdJyc8GCHCebw)
 * [06. ERD](https://aquerytool.com:443/aquerymain/index/?rurl=2dbab77d-ee54-4eee-8bb0-6dece2eb67a8&) -- pw - 6e52ti
