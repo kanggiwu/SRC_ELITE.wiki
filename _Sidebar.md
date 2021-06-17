@@ -63,7 +63,7 @@
 *  <a href="https://github.com/geundu/KOSMO80_FINAL/wiki/%ED%9A%8C%EC%9E%A1%EB%8D%B0-21-06-14"> 21/06/14 </a> <br>
 *  <a href="https://github.com/geundu/KOSMO80_FINAL/wiki/%ED%9A%8C%EC%9E%A1%EB%8D%B0-21-06-15"> 21/06/15 </a> <br>
 *  <a href="https://github.com/geundu/KOSMO80_FINAL/wiki/%ED%9A%8C%EC%9E%A1%EB%8D%B0-21-06-16"> 21/06/16 </a> <br>
-*  <a href="https://github.com/geundu/KOSMO80_FINAL/wiki/%ED%9A%8C%EC%9E%A1%EB%8D%B0-21-06-17"> 21/06/17 </a> <br>
+*  <a href="https://github.com/kanggiwu/ERP_Program/wiki/0617"> 21/06/17 </a> <br>
 *  <a href="https://github.com/geundu/KOSMO80_FINAL/wiki/%ED%9A%8C%EC%9E%A1%EB%8D%B0-21-06-18"> 21/06/18 </a> <br>
 *  <a href="https://github.com/geundu/KOSMO80_FINAL/wiki/%ED%9A%8C%EC%9E%A1%EB%8D%B0-21-06-19"> 21/06/19 </a> <br>
 *  <a href="https://github.com/geundu/KOSMO80_FINAL/wiki/%ED%9A%8C%EC%9E%A1%EB%8D%B0-21-06-20"> 21/06/20 </a> <br>
